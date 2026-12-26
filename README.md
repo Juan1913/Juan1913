@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/mascara-anon.svg" width="100%" alt="Máscara en caracteres de terminal - JUAN1913, ciberseguridad"/>
+<img src="assets/mascara-hat.svg" width="100%" alt="Máscara en caracteres de terminal - JUAN1913, ciberseguridad"/>
 
 <img src="assets/nmap.svg" width="100%" alt="nmap: arsenal"/>
 
