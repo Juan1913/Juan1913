@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/sombrero.svg" width="100%" alt="Sombrero rojo en ceros y unos - JUAN1913, ciberseguridad"/>
+<img src="assets/fedora.svg" width="100%" alt="Sombrero rojo en ceros y unos - JUAN1913, ciberseguridad"/>
 
 <img src="assets/nmap.svg" width="100%" alt="nmap: arsenal"/>
 
