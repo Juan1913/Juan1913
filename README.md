@@ -17,7 +17,7 @@
 
 <img src="assets/t-actividad.svg" width="100%" alt="Actividad"/>
 
-<img src="https://streak-stats.demolab.com/?user=Juan1913&hide_border=true&background=05080A&stroke=00FF9C&ring=00FF9C&fire=FF2BD6&currStreakLabel=00FF9C&sideLabels=00D9FF&currStreakNum=D7FBE8&sideNums=D7FBE8&dates=5F7F72&card_width=1200" width="100%" alt="Racha de contribuciones"/>
+<img src="https://streak-stats.demolab.com/?user=Juan1913&hide_border=true&background=0B0809&stroke=ff2e4d&ring=ff2e4d&fire=FF9F1C&currStreakLabel=ff2e4d&sideLabels=FF9F1C&currStreakNum=F4EEF0&sideNums=F4EEF0&dates=85737A&card_width=1200" width="100%" alt="Racha de contribuciones"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Juan1913/Juan1913/output/snake-dark.svg"/>
