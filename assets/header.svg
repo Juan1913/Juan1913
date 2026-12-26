@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Juan1913 - Ciberseguridad">
+<style>
+ text{font-family:'JetBrains Mono','Fira Code',Consolas,monospace}
+ .l{opacity:0;animation:in .4s forwards}
+ .b{animation:blink 1s steps(1) infinite}
+ @keyframes in{to{opacity:1}}
+ @keyframes blink{50%{opacity:0}}
+</style>
+<rect width="1200" height="300" rx="14" fill="#0a0f0d"/>
+<rect x="1" y="1" width="1198" height="298" rx="13" fill="none" stroke="#10b981" stroke-opacity=".5"/>
+<circle cx="30" cy="26" r="7" fill="#ef4444"/><circle cx="54" cy="26" r="7" fill="#f59e0b"/><circle cx="78" cy="26" r="7" fill="#10b981"/>
+<text x="600" y="31" text-anchor="middle" font-size="15" fill="#6b7280">juan1913@kali: ~</text>
+<line x1="0" y1="50" x2="1200" y2="50" stroke="#1f2937"/>
+<g class="l" style="animation-delay:.2s"><text x="44" y="95" font-size="20" fill="#10b981">$ <tspan fill="#e5e7eb">whoami</tspan></text></g>
+<g class="l" style="animation-delay:.8s"><text x="44" y="150" font-size="44" font-weight="700" fill="#34d399">Juan1913</text></g>
+<g class="l" style="animation-delay:1.4s"><text x="44" y="192" font-size="22" fill="#e5e7eb">Ciberseguridad · Seguridad ofensiva · Defensa · Auditoría</text></g>
+<g class="l" style="animation-delay:2s"><text x="44" y="232" font-size="20" fill="#10b981">$ <tspan fill="#9ca3af">./construir --herramientas --laboratorios --solo-con-autorizacion</tspan></text></g>
+<g class="l" style="animation-delay:2.6s"><text x="44" y="268" font-size="20" fill="#10b981">$ <tspan class="b" fill="#34d399">█</tspan></text></g>
+</svg>
