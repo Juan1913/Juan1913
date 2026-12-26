@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/halcon.svg" width="100%" alt="Halcón en ceros y unos - JUAN1913, ciberseguridad"/>
+<img src="assets/whoami.svg" width="100%" alt="JUAN1913, ciberseguridad"/>
 
 <img src="assets/nmap.svg" width="100%" alt="nmap: arsenal"/>
 
