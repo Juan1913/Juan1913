@@ -1,27 +1,26 @@
-<div align="center">
+<img src="assets/banner.svg" width="100%" alt="Juan Manuel Torres, Security Engineer"/>
 
-<img src="assets/whoami.svg" width="100%" alt="JUAN1913, ciberseguridad"/>
+Trabajo en seguridad desde 2016: empecé monitoreando eventos en un SOC, pasé por auditoría y desarrollo, y hoy dirijo los controles de ciberseguridad de una plataforma financiera. Estudio Ingeniería en Seguridad de la Información en la Universidad de Manizales.
 
-<img src="assets/nmap.svg" width="100%" alt="nmap: arsenal"/>
+[LinkedIn](https://linkedin.com/in/juan-torres-rueda-368762262)
 
-<img src="assets/proyectos.svg" width="100%" alt="nmap: proyectos"/>
+### En qué trabajo
 
-<a href="https://github.com/Juan1913/springhawk-Spring-Boot-Security-Scanner-"><code>./SpringHawk</code></a> ·
-<a href="https://github.com/Juan1913/wphawk-Wordpress-vulnerability-scan"><code>./WPHawk</code></a> ·
-<a href="https://github.com/Juan1913/jshawk"><code>./JSHawk</code></a> ·
-<a href="https://github.com/Juan1913/paylab"><code>./PayLab</code></a> ·
-<a href="https://github.com/Juan1913/wifi-pentesting-tool"><code>./WiFi-Cracker</code></a> ·
-<a href="https://github.com/Juan1913/TLS-Encrypted-Command-Executor-in-Go"><code>./TLS-Executor</code></a>
+<img src="assets/areas.svg" width="100%" alt="Red y perímetro, criptografía, desarrollo seguro, detección y auditoría"/>
 
-<img src="assets/actividad.svg" width="100%" alt="Actividad"/>
+### Proyectos
 
-<img src="https://streak-stats.demolab.com/?user=Juan1913&hide_border=true&background=0B0809&stroke=ff2e4d&ring=ff2e4d&fire=FF9F1C&currStreakLabel=ff2e4d&sideLabels=FF9F1C&currStreakNum=F4EEF0&sideNums=F4EEF0&dates=85737A&card_width=1200" width="100%" alt="Racha de contribuciones"/>
+<p align="center">
+<a href="https://github.com/Juan1913/pipehawk-github-actions-scanner"><img src="assets/p-pipehawk.svg" width="49%" alt="PipeHawk: Auditor de GitHub Actions"/></a>
+<a href="https://github.com/Juan1913/springhawk-Spring-Boot-Security-Scanner-"><img src="assets/p-springhawk.svg" width="49%" alt="SpringHawk: Escáner para Spring Boot"/></a>
+<a href="https://github.com/Juan1913/paylab"><img src="assets/p-paylab.svg" width="49%" alt="PayLab: Laboratorio de pagos"/></a>
+<a href="https://github.com/Juan1913/wphawk-Wordpress-vulnerability-scan"><img src="assets/p-wphawk.svg" width="49%" alt="WPHawk: Escáner para WordPress"/></a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Juan1913/Juan1913/output/snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/Juan1913/Juan1913/output/snake.svg" width="100%" alt="Serpiente de contribuciones"/>
-</picture>
+### Trayectoria
 
-<sub>⚠️ Herramientas para uso educativo y pruebas autorizadas.</sub>
+<img src="assets/trayectoria.svg" width="100%" alt="Trayectoria desde 2015"/>
 
-</div>
+### Herramientas
+
+<img src="https://img.shields.io/badge/AWS-151c30?style=flat-square&logo=icloud&logoColor=ff5d73" alt="AWS"/> <img src="https://img.shields.io/badge/Linux-151c30?style=flat-square&logo=linux&logoColor=ff5d73" alt="Linux"/> <img src="https://img.shields.io/badge/Docker-151c30?style=flat-square&logo=docker&logoColor=ff5d73" alt="Docker"/> <img src="https://img.shields.io/badge/Jenkins-151c30?style=flat-square&logo=jenkins&logoColor=ff5d73" alt="Jenkins"/> <img src="https://img.shields.io/badge/Java-151c30?style=flat-square&logo=openjdk&logoColor=ff5d73" alt="Java"/> <img src="https://img.shields.io/badge/Spring_Boot-151c30?style=flat-square&logo=springboot&logoColor=ff5d73" alt="Spring Boot"/> <img src="https://img.shields.io/badge/Go-151c30?style=flat-square&logo=go&logoColor=ff5d73" alt="Go"/> <img src="https://img.shields.io/badge/Python-151c30?style=flat-square&logo=python&logoColor=ff5d73" alt="Python"/> <img src="https://img.shields.io/badge/Bash-151c30?style=flat-square&logo=gnubash&logoColor=ff5d73" alt="Bash"/> <img src="https://img.shields.io/badge/PostgreSQL-151c30?style=flat-square&logo=postgresql&logoColor=ff5d73" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Kafka-151c30?style=flat-square&logo=apachekafka&logoColor=ff5d73" alt="Kafka"/>
