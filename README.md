@@ -1,4 +1,4 @@
-<img src="assets/terminal.svg" width="100%" alt="Juan Manuel Torres, Security Engineer"/>
+<img src="assets/terminal-v2.svg" width="100%" alt="Juan Manuel Torres, Security Engineer"/>
 
 Trabajo en seguridad desde 2016: empecé monitoreando eventos en un SOC, pasé por auditoría y desarrollo, y hoy dirijo los controles de ciberseguridad de una plataforma financiera. Estudio Ingeniería en Seguridad de la Información en la Universidad de Manizales.
 
